@@ -10,7 +10,6 @@
 - Emmery Mendoza
 
 **Repository:** [https://github.com/WhimsyMushroom/voice-controlled-smart-fan](https://github.com/WhimsyMushroom/voice-controlled-smart-fan)  
-**Recorded Commit:** `35a96e26533093ed9e95443656e3d140439280e8`
 
 ---
 
